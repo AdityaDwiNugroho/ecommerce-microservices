@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.pdf
+*.docx
+*.lnk
+.env
+.DS_Store
+Thumbs.db
